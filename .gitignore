@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Storage/Data
+storage/metadata/metadata.json
+storage/metadata/metadata.json.backup
+storage/metadata/versions/
+storage/node*/chunks/
+storage/node*/metadata/
+storage/node*/versions/
+storage/backups/
+
+# Temporary files
+*.tmp
+*.temp
+test_file.txt
+test_upload.txt
+downloaded_file.txt
+test.txt
+
+# Environment specific
+config/local*.py
+.env.local
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Build artifacts
+*.whl
+*.tar.gz
+*.zip
+
+# IDE cache
+*.code-workspace
